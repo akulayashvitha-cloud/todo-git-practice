@@ -1,10 +1,7 @@
 \# My Todo List
+## Features
 
-
-
-This is my first Git practice project.
-
-
-
-I am learning Git and GitHub.
-
+- Add tasks
+- Mark tasks as completed
+- Delete tasks
+- Set reminders
